@@ -41,3 +41,7 @@ cargo build --release    # target/release/drg-save-editor.exe
 ### 界面字体
 
 `assets/NotoSansSC-Regular-subset.ttf` 是思源黑体（Noto Sans SC）的常用字子集，由 `tools/build_font.py` 生成，按 [SIL Open Font License](assets/OFL.txt) 使用。
+
+## 许可证
+
+[MIT](LICENSE)。内置字体除外，它使用 [SIL Open Font License](assets/OFL.txt)。
