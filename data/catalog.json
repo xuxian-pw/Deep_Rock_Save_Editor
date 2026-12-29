@@ -1,0 +1,1310 @@
+[
+ {
+  "id": "91fb7410e53fb64ebac7558e2c415e58",
+  "zh": "CRSPR 火焰喷射器",
+  "en": "CRSPR Flamethrower",
+  "dwarf": "driller",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "c5057a9608cf5e4ba4aab32ad613ba3e",
+    "zh": "轻量油罐",
+    "en": "Lighter Tanks",
+    "kind": "clean"
+   },
+   {
+    "id": "415f1d83a77e7a448dbf60383103fd6c",
+    "zh": "黏性助剂",
+    "en": "Sticky Additive",
+    "kind": "clean"
+   },
+   {
+    "id": "71588d43a7589a4abe61a8de2eb449bf",
+    "zh": "紧凑阀门",
+    "en": "Compact Feed Valves",
+    "kind": "balanced"
+   },
+   {
+    "id": "19e85d1c3585b349b151779cbd7303d9",
+    "zh": "燃油流扩散器",
+    "en": "Fuel Stream Diffuser",
+    "kind": "balanced"
+   },
+   {
+    "id": "6431a8ddeaa6894b90c57bac7552a5ff",
+    "zh": "物理熔穿",
+    "en": "Face Melter",
+    "kind": "unstable"
+   },
+   {
+    "id": "e5d05e38562b34408054603f41e99091",
+    "zh": "灼热浪潮",
+    "en": "Scorching Tide",
+    "kind": "unstable"
+   },
+   {
+    "id": "f28c3ee38a960d48965e9f69f56b3f19",
+    "zh": "黏性燃油",
+    "en": "Sticky Fuel",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "82082aab25319f43b43a8458f5228e8c",
+  "zh": "急冻喷射炮",
+  "en": "Cryo Cannon",
+  "dwarf": "driller",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "ce660c4dd9980043a802a17a4569c0ac",
+    "zh": "改良热效率",
+    "en": "Improved Thermal Efficiency",
+    "kind": "clean"
+   },
+   {
+    "id": "2406e7980f5ccc449b3ff39c9b9f0807",
+    "zh": "冰气凝棘",
+    "en": "Crystal Nucleation",
+    "kind": "balanced"
+   },
+   {
+    "id": "88f8eab206ec7b46a31c8f034b44931a",
+    "zh": "流量扩充",
+    "en": "Flow Rate Expansion",
+    "kind": "balanced"
+   },
+   {
+    "id": "d518cb371a32a0449b345e4f58d34c91",
+    "zh": "冰锥",
+    "en": "Ice Spear",
+    "kind": "balanced"
+   },
+   {
+    "id": "6adb23b3c8ed884086a88b8107c93cbe",
+    "zh": "制冷调整",
+    "en": "Tuned Cooler",
+    "kind": "balanced"
+   },
+   {
+    "id": "7b11755997b6564e97b1032a828eb90f",
+    "zh": "冰刃风暴",
+    "en": "Ice Storm",
+    "kind": "unstable"
+   },
+   {
+    "id": "c1f16f970c9c1047af836bf6cbfebcad",
+    "zh": "雪球",
+    "en": "Snowball",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "f1985b1c74c1a548b789b8ac8517fe4e",
+  "zh": "蚀泥喷射泵",
+  "en": "Corrosive Sludge Pump",
+  "dwarf": "driller",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "4956672ba68d3a439d4ec260f0b98ce4",
+    "zh": "让泥浆飞",
+    "en": "AG Mixture",
+    "kind": "clean"
+   },
+   {
+    "id": "eccab2551405f044a93ffb6c51ff9b39",
+    "zh": "蚀骨泥潭",
+    "en": "Hydrogen Ion Additive",
+    "kind": "clean"
+   },
+   {
+    "id": "48b4de944d359341920efcbbadd235c5",
+    "zh": "泥浆炸裂",
+    "en": "Combustive Goo Mix",
+    "kind": "balanced"
+   },
+   {
+    "id": "c1d77a8bafd433408e4a8397f1a63aec",
+    "zh": "蚀泥迸裂",
+    "en": "Disperser Compound",
+    "kind": "balanced"
+   },
+   {
+    "id": "539f16d0eca50447b21bd3b1add439cb",
+    "zh": "即蚀刑乐",
+    "en": "Volatile Impact Mixture",
+    "kind": "balanced"
+   },
+   {
+    "id": "4ccc7e994163a14aaac97ab3777ff1f9",
+    "zh": "黏液轰炸",
+    "en": "Goo Bomber Special",
+    "kind": "unstable"
+   },
+   {
+    "id": "ea7d273b56099b4b9f44768a099a8c1c",
+    "zh": "霰射泥浆",
+    "en": "Sludge Blast",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "9d772549a4b54045a1377f38795655c1",
+  "zh": "苏巴特 120 半自动手枪",
+  "en": "Subata 120",
+  "dwarf": "driller",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "a4ab7c627af7fe4fa235e3aac398ed1f",
+    "zh": "连锁打击",
+    "en": "Chain Hit",
+    "kind": "clean"
+   },
+   {
+    "id": "d57b542fbc793542b6bb5617c1a67229",
+    "zh": "自制火药",
+    "en": "Homebrew Powder",
+    "kind": "clean"
+   },
+   {
+    "id": "378c64dbc2754645bb9ab80bacfa5812",
+    "zh": "元素底火",
+    "en": "Elemental Primer",
+    "kind": "balanced"
+   },
+   {
+    "id": "f13e20c4e74976438e85c237ae071830",
+    "zh": "超大弹匣",
+    "en": "Oversized Magazine",
+    "kind": "balanced"
+   },
+   {
+    "id": "28a8e817e50a7346963e418ba08dfe18",
+    "zh": "全自动射击",
+    "en": "Automatic Fire",
+    "kind": "unstable"
+   },
+   {
+    "id": "2949a3be68ea2a4197d532af80549101",
+    "zh": "爆破装填",
+    "en": "Explosive Reload",
+    "kind": "unstable"
+   },
+   {
+    "id": "14c3d9b17ae4de49a555563a64cb8d81",
+    "zh": "毒素陷阱",
+    "en": "Neurotoxin Minelets",
+    "kind": "unstable"
+   },
+   {
+    "id": "587488ba77b28d4da177400d995737a7",
+    "zh": "镇定弹药",
+    "en": "Tranquilizer Rounds",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "4e96f432d0182343a62e81d821a1480f",
+  "zh": "实验性等离子蓄能手枪",
+  "en": "Experimental Plasma Charger",
+  "dwarf": "driller",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "97822071d586ce45acd6489782b700fa",
+    "zh": "能量重导",
+    "en": "Energy Rerouting",
+    "kind": "clean"
+   },
+   {
+    "id": "f1e6cc307c11de4586b88b419e530abf",
+    "zh": "磁力制冷",
+    "en": "Magnetic Cooling Unit",
+    "kind": "clean"
+   },
+   {
+    "id": "a0e018c45fe679418fd3730e6e9b631d",
+    "zh": "热导管",
+    "en": "Heat Pipe",
+    "kind": "balanced"
+   },
+   {
+    "id": "39e43e13cc0dae4691dd51a11383e9e1",
+    "zh": "沉重打击",
+    "en": "Heavy Hitter",
+    "kind": "balanced"
+   },
+   {
+    "id": "659b31db5c9b354d8616949f772c4026",
+    "zh": "空域扩张",
+    "en": "Field Magnifier",
+    "kind": "unstable"
+   },
+   {
+    "id": "55bb52a0ecfa7c43b37bbbe640114196",
+    "zh": "超载充能",
+    "en": "Overcharger",
+    "kind": "unstable"
+   },
+   {
+    "id": "165cd93e660b8147bca2f86cde5cf8f7",
+    "zh": "长时电浆",
+    "en": "Persistent Plasma",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "299fdb2466194e419c213eed4b50fa02",
+  "zh": "柯莱特 微波烹调者",
+  "en": "Colette Wave Cooker",
+  "dwarf": "driller",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "5f614059b3ada14e930831ef4b609802",
+    "zh": "液冷系统",
+    "en": "Liquid Cooling System",
+    "kind": "clean"
+   },
+   {
+    "id": "79a870ed00c9814a942be4ad49a10b63",
+    "zh": "超聚镜头",
+    "en": "Super Focus Lens",
+    "kind": "clean"
+   },
+   {
+    "id": "0cd9e18b85e271449901d38d50ba62b4",
+    "zh": "扩散射线",
+    "en": "Diffusion Ray",
+    "kind": "balanced"
+   },
+   {
+    "id": "a3e85790abcbc74abccb3cc636509a1b",
+    "zh": "超级电容",
+    "en": "Mega Power Supply",
+    "kind": "balanced"
+   },
+   {
+    "id": "73c721357c4a114595de764411941b43",
+    "zh": "正弦放大",
+    "en": "Sinusoidal Amplifier",
+    "kind": "balanced"
+   },
+   {
+    "id": "48648832aa11e04dae9f2e8adf89ad8d",
+    "zh": "脓包坏死",
+    "en": "Blistering Necrosis",
+    "kind": "unstable"
+   },
+   {
+    "id": "c6478b2125725f48ac7d623e86bedb52",
+    "zh": "脑波搅乱",
+    "en": "Brain Wave Scrambler",
+    "kind": "unstable"
+   },
+   {
+    "id": "5edd2987db047f498add72fceb6c1ee3",
+    "zh": "伽马污染",
+    "en": "Gamma Contamination",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "b66739f359a40443b70d9bacf8aa2d39",
+  "zh": "“疣猪” 210 自动霰弹枪",
+  "en": "\"Warthog\" Auto 210",
+  "dwarf": "engineer",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "cd4eec38c029724e8317ccdc22d06057",
+    "zh": "轻量弹匣",
+    "en": "Light-weight Magazines",
+    "kind": "clean"
+   },
+   {
+    "id": "338dd238332a2e4ea5490208aad7f502",
+    "zh": "眩晕打击",
+    "en": "Stunner",
+    "kind": "clean"
+   },
+   {
+    "id": "07e9279956bf9c418eea313e2dc59f8d",
+    "zh": "磁力势阱",
+    "en": "Magnetic Pellet Alignment",
+    "kind": "balanced"
+   },
+   {
+    "id": "70122ba2fbdabf4895dc09c90294e685",
+    "zh": "循环过载",
+    "en": "Cycle Overload",
+    "kind": "unstable"
+   },
+   {
+    "id": "62d4c94c1367e8419691b677837da4fb",
+    "zh": "迷你霰弹",
+    "en": "Mini Shells",
+    "kind": "unstable"
+   },
+   {
+    "id": "4ad58615ac68374f819663ad4c510b6d",
+    "zh": "泵动改造",
+    "en": "Pump Action",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "ddb5da9086cd4442af6006de2a4390a9",
+  "zh": "“百万” 伏特微型冲锋枪",
+  "en": "\"Stubby\" Voltaic SMG",
+  "dwarf": "engineer",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "13cf1c4a6992924a9aff5ceaf05b7106",
+    "zh": "细制弹药",
+    "en": "Super-Slim Rounds",
+    "kind": "clean"
+   },
+   {
+    "id": "ce9490445b036b49b89db2bc8d18fd12",
+    "zh": "精心保养",
+    "en": "Well Oiled Machine",
+    "kind": "clean"
+   },
+   {
+    "id": "81b842310e01b847bf99774dbc3dc0dd",
+    "zh": "电磁反馈",
+    "en": "EM Refire Booster",
+    "kind": "balanced"
+   },
+   {
+    "id": "464b23599a0dde489b152c4d730b6ef4",
+    "zh": "合金部件",
+    "en": "Hyperalloy Assembly",
+    "kind": "balanced"
+   },
+   {
+    "id": "05b157a075e0734bb471ef8dae692865",
+    "zh": "轻量弹药",
+    "en": "Light-weight Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "3c42dbea3021ee44af6d944a91314d75",
+    "zh": "导体附加",
+    "en": "Micro-Conductor Add-On",
+    "kind": "unstable"
+   },
+   {
+    "id": "0c1baa64b03cb94ebb77b7b55e7c6c87",
+    "zh": "炮台电磁爆炸",
+    "en": "Turret EM Discharge",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "192ac9d763b05942a4a92436658cdac2",
+  "zh": "LOK-1 智能步枪",
+  "en": "LOK-1 Smart Rifle",
+  "dwarf": "engineer",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "b63d1376d90ddd4c986851d791e737ab",
+    "zh": "破甲模块",
+    "en": "Armor Break Module",
+    "kind": "clean"
+   },
+   {
+    "id": "538a52e774fcb24c85e5f7f1ce63e3fa",
+    "zh": "威胁肃清",
+    "en": "Eraser",
+    "kind": "clean"
+   },
+   {
+    "id": "6fa83e783551f54a97bc04f09df1a842",
+    "zh": "连“锁”爆弹",
+    "en": "Explosive Chemical Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "956bb51f4d8f254291a0c0e740bd07cf",
+    "zh": "神经套索",
+    "en": "Neuro-Lasso",
+    "kind": "balanced"
+   },
+   {
+    "id": "798b9546ab16b34cad766dab554150d9",
+    "zh": "夺命凶弹",
+    "en": "Seeker Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "8884ed69b093e44681f36c74fd1e772f",
+    "zh": "死刑宣判",
+    "en": "Executioner",
+    "kind": "unstable"
+   },
+   {
+    "id": "4e71a830f4274647a5c763a1e9cbc41a",
+    "zh": "“大聪明”扳机系统™",
+    "en": "SmЯt Trigger OS™",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "501a4f4ccc24cb42b0287f2af9ae120d",
+  "zh": "深核 40mm 便携式榴弹发射器",
+  "en": "DeepCore 40mm PGL",
+  "dwarf": "engineer",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "b912059a3f86e44ba2985450d136ccb5",
+    "zh": "大扫除",
+    "en": "Clean Sweep",
+    "kind": "clean"
+   },
+   {
+    "id": "a97694e1a9b7484eb66e14dbf830db6b",
+    "zh": "仓鼠",
+    "en": "Pack Rat",
+    "kind": "clean"
+   },
+   {
+    "id": "ee5713fa91a0e245a1c0bfce15212074",
+    "zh": "压缩弹药",
+    "en": "Compact Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "1b62704137bae141982892e9947fa199",
+    "zh": "手动引爆",
+    "en": "Manual Detonator",
+    "kind": "balanced"
+   },
+   {
+    "id": "db7ec788b46fce4c9800a25010a0e8ea",
+    "zh": "RJ250 化合物",
+    "en": "RJ250 Compound",
+    "kind": "balanced"
+   },
+   {
+    "id": "87d2434388d3fc45884e351dcbe70f7c",
+    "zh": "胖男孩",
+    "en": "Fat Boy",
+    "kind": "unstable"
+   },
+   {
+    "id": "bc4cd684621bf6449607373a534a574f",
+    "zh": "超推进剂",
+    "en": "Hyper Propellant",
+    "kind": "unstable"
+   },
+   {
+    "id": "49fed891d3d84043afa7b71194a2c554",
+    "zh": "分型智导",
+    "en": "Smart Cluster",
+    "kind": "unstable"
+   },
+   {
+    "id": "df582b4a81890441b983efbe2f7967f0",
+    "zh": "磁暴弹头",
+    "en": "Supercell Payload",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "28d22472c409224eaffacac8b1377287",
+  "zh": "等离子切割器",
+  "en": "Breach Cutter",
+  "dwarf": "engineer",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "96940c7cdcefa84084dd4d60d2e81b2d",
+    "zh": "轻量匣壁",
+    "en": "Light-weight Cases",
+    "kind": "clean"
+   },
+   {
+    "id": "05db2fa3b969e04f8644f5be6c204020",
+    "zh": "旋转控制",
+    "en": "Roll Control",
+    "kind": "clean"
+   },
+   {
+    "id": "3d7c9c85f6d3a549a2d6edb09918314b",
+    "zh": "强化电浆流",
+    "en": "Stronger Plasma Current",
+    "kind": "clean"
+   },
+   {
+    "id": "7fa184cb9d21874d82bf9ddafc7c91d7",
+    "zh": "高压转接",
+    "en": "High Voltage Crossover",
+    "kind": "balanced"
+   },
+   {
+    "id": "744251ed25d4484aa38dfbdbf43bc5b9",
+    "zh": "冷血追命",
+    "en": "Return to Sender",
+    "kind": "balanced"
+   },
+   {
+    "id": "78a8c5b0e94511c19a6f8b833da38d0b",
+    "zh": "能量疾增",
+    "en": "Velocity Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "8ed912f8267b844482eeda86604451a5",
+    "zh": "地狱火",
+    "en": "Inferno",
+    "kind": "unstable"
+   },
+   {
+    "id": "340afbc6c306044281013181e0026e1b",
+    "zh": "死亡圆舞",
+    "en": "Spinning Death",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "f9cc8dcbb9ebc44f9b0cb80d58f30031",
+  "zh": "心石聚能炮",
+  "en": "Shard Diffractor",
+  "dwarf": "engineer",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "f1432f121f68e04da0c5dd8e50cf717d",
+    "zh": "效率调整",
+    "en": "Efficiency Tweaks",
+    "kind": "clean"
+   },
+   {
+    "id": "71d81bc3dbc28f4d905a6c9f4a8b55ae",
+    "zh": "自动光控",
+    "en": "Automated Beam Controller",
+    "kind": "balanced"
+   },
+   {
+    "id": "f1880c6f7bef10478e77ee4fc63481f6",
+    "zh": "反馈循环",
+    "en": "Feedback Loop",
+    "kind": "balanced"
+   },
+   {
+    "id": "cda97c7a7795204e91d9e1e7e943c888",
+    "zh": "分光棱镜",
+    "en": "Prismatic Lens",
+    "kind": "balanced"
+   },
+   {
+    "id": "7bb7c21fa1d1e64a8c007ce6a023a412",
+    "zh": "熔火核心",
+    "en": "Volatile Impact Reactor",
+    "kind": "balanced"
+   },
+   {
+    "id": "187a18ba5283d24c905a37f4fb123ba0",
+    "zh": "聚能过载",
+    "en": "Overdrive Booster",
+    "kind": "unstable"
+   },
+   {
+    "id": "d330723969bce44cb1ebe9009a2f6e0d",
+    "zh": "聚能爆炸",
+    "en": "Plastcrete Catalyst",
+    "kind": "unstable"
+   },
+   {
+    "id": "c86112df9163104d9d7b29a0fa37d71e",
+    "zh": "护能传导",
+    "en": "Shield Transfer Module",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "df573b09420b2e408bce3ab9d36542f8",
+  "zh": "“铅暴” 转管机枪",
+  "en": "\"Lead Storm\" Powered Minigun",
+  "dwarf": "gunner",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "b55d6170eea5d743ac4b28293c0c4673",
+    "zh": "多转快点，小妞！",
+    "en": "A little more oomph!",
+    "kind": "clean"
+   },
+   {
+    "id": "01d4653903832f498c50f7719d58e89b",
+    "zh": "超薄鼓壁",
+    "en": "Thinned Drum Walls",
+    "kind": "clean"
+   },
+   {
+    "id": "63156673f2174f449f598f8729ac0c65",
+    "zh": "烈火地狱",
+    "en": "Burning Hell",
+    "kind": "balanced"
+   },
+   {
+    "id": "2e9fbfb43b7b554fb3728780f1334824",
+    "zh": "紧凑送弹",
+    "en": "Compact Feed Mechanism",
+    "kind": "balanced"
+   },
+   {
+    "id": "fbb1014758606a41888e378f69e3cd61",
+    "zh": "排气引导",
+    "en": "Exhaust Vectoring",
+    "kind": "balanced"
+   },
+   {
+    "id": "b6772bcbdab2a8469058b4c0ac876413",
+    "zh": "转轮过载",
+    "en": "Rotary Overdrive",
+    "kind": "balanced"
+   },
+   {
+    "id": "ed4036806a69e848bc72dde3cdeac456",
+    "zh": "子弹地狱",
+    "en": "Bullet Hell",
+    "kind": "unstable"
+   },
+   {
+    "id": "7cd10e2c55583041b577141c854bee62",
+    "zh": "铅弹风暴",
+    "en": "Lead Storm",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "763a96f020192646a61d41f498be4285",
+  "zh": "“雷暴云砧” 重型双管机炮",
+  "en": "\"Thunderhead\" Heavy Autocannon",
+  "dwarf": "gunner",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "01e23067cbb9a6428ae4394c99f1d2bb",
+    "zh": "复合弹鼓",
+    "en": "Composite Drums",
+    "kind": "clean"
+   },
+   {
+    "id": "cb83fd6c13c63f4982dc87b9796311c8",
+    "zh": "破片弹药",
+    "en": "Splintering Shells",
+    "kind": "clean"
+   },
+   {
+    "id": "8c0142a687637a4ea4cc8a7f84b9610a",
+    "zh": "地毯轰炸",
+    "en": "Carpet Bomber",
+    "kind": "balanced"
+   },
+   {
+    "id": "3dd5e8141c483e43aa3e0708ce75d663",
+    "zh": "战斗机动",
+    "en": "Combat Mobility",
+    "kind": "balanced"
+   },
+   {
+    "id": "86aa0dd13fd37e43b2fbf176ee5de815",
+    "zh": "大贝莎",
+    "en": "Big Bertha",
+    "kind": "unstable"
+   },
+   {
+    "id": "f87380fa4ec44a41a79974f6bac074a6",
+    "zh": "迫击炮弹",
+    "en": "Mortar Rounds",
+    "kind": "unstable"
+   },
+   {
+    "id": "32654e9478165e4da3f0dbd33b180341",
+    "zh": "毒素载荷",
+    "en": "Neurotoxin Payload",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "a3ed6a8ace08cd4db471a10c697b6b64",
+  "zh": "“飓风” 制导火箭系统",
+  "en": "\"Hurricane\" Guided Rocket System",
+  "dwarf": "gunner",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "1e41880c9e18fc439b82b69f19f0a191",
+    "zh": "破片飞弹",
+    "en": "Fragmentation Missiles",
+    "kind": "clean"
+   },
+   {
+    "id": "2a257648df688844ba3db091a3756ba5",
+    "zh": "过载供弹",
+    "en": "Overtuned Feed Mechanism",
+    "kind": "clean"
+   },
+   {
+    "id": "c873e29a463e4f4dad4821d92bc31fb4",
+    "zh": "布雷系统",
+    "en": "Minelayer System",
+    "kind": "balanced"
+   },
+   {
+    "id": "01cd9aad2398fb46818a3f6f6a96384a",
+    "zh": "贯穿爆破",
+    "en": "Plasma Burster Missiles",
+    "kind": "balanced"
+   },
+   {
+    "id": "22b4fa6e4cc458458bc3533e783e202d",
+    "zh": "集束轰炸",
+    "en": "Cluster Charges",
+    "kind": "unstable"
+   },
+   {
+    "id": "c24639fb04a00949be8f00cd38462b84",
+    "zh": "疾速飞弹",
+    "en": "Jet Fuel Homebrew",
+    "kind": "unstable"
+   },
+   {
+    "id": "8e6816c3daee2c49b93e8fa67cf13b1a",
+    "zh": "火箭弹幕",
+    "en": "Rocket Barrage",
+    "kind": "unstable"
+   },
+   {
+    "id": "52de47b5a2579e418564f19382240866",
+    "zh": "齐射模块",
+    "en": "Salvo Module",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "d8a5f7f6bd131d45acbd2cfe7e5416cc",
+  "zh": "“斗牛犬” 重型左轮手枪",
+  "en": "\"Bulldog\" Heavy Revolver",
+  "dwarf": "gunner",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "5885a33b15ae844591a66b65a2e5494e",
+    "zh": "连锁打击",
+    "en": "Chain Hit",
+    "kind": "clean"
+   },
+   {
+    "id": "ee0ea320e9be6341a04a1a81a9bbb803",
+    "zh": "强效失能",
+    "en": "Stopping Power",
+    "kind": "clean"
+   },
+   {
+    "id": "cd6993f938e27c49ac69293bf942a8f0",
+    "zh": "自制火药",
+    "en": "Homebrew Powder",
+    "kind": "balanced"
+   },
+   {
+    "id": "a937dc3938dee8418cd0641cce19b46a",
+    "zh": "六连射手",
+    "en": "Six Shooter",
+    "kind": "balanced"
+   },
+   {
+    "id": "d1306cbc8421b248a4b95b332df3e056",
+    "zh": "易燃子弹",
+    "en": "Volatile Bullets",
+    "kind": "balanced"
+   },
+   {
+    "id": "f2968ee4b20d0c49bd9e84b02f332436",
+    "zh": "碎甲弹药",
+    "en": "Dismantler Rounds",
+    "kind": "unstable"
+   },
+   {
+    "id": "d53f94fbc05e0448b57bc9df6846267b",
+    "zh": "巨象弹药",
+    "en": "Elephant Rounds",
+    "kind": "unstable"
+   },
+   {
+    "id": "db02b4e77d43bf44a4749982c0879b77",
+    "zh": "魔法子弹",
+    "en": "Magic Bullets",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "b95edec1bddb1c478e5dc57322105134",
+  "zh": "BRT7 连发手枪",
+  "en": "BRT7 Burst Fire Gun",
+  "dwarf": "gunner",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "6f26a8b49f967c4d999f734645eae2c4",
+    "zh": "复合弹壳",
+    "en": "Composite Casings",
+    "kind": "clean"
+   },
+   {
+    "id": "414916957ad3d0409b5fe3692a46dd19",
+    "zh": "全腔密封",
+    "en": "Full Chamber Seal",
+    "kind": "clean"
+   },
+   {
+    "id": "c020bd43b07f84418d490f9b119fcaee",
+    "zh": "电磁校准",
+    "en": "Magnetic Barrel Alignment",
+    "kind": "clean"
+   },
+   {
+    "id": "2ff3d4c92d59304592009fa2e39bffc6",
+    "zh": "紧凑弹匣",
+    "en": "Compact Mags",
+    "kind": "balanced"
+   },
+   {
+    "id": "88abd40a78329942884c00d7f22dac90",
+    "zh": "实验弹药",
+    "en": "Experimental Rounds",
+    "kind": "balanced"
+   },
+   {
+    "id": "4a4f93fe1ac31e41b897c1f1b264a672",
+    "zh": "电击陷阱",
+    "en": "Electro Minelets",
+    "kind": "unstable"
+   },
+   {
+    "id": "f1ae55cf592e7746a0001d61584bdf2a",
+    "zh": "铅弹散射",
+    "en": "Lead Spray",
+    "kind": "unstable"
+   },
+   {
+    "id": "8f1c6a1a23a6df4cbca5510c4a19f221",
+    "zh": "微型镖弹",
+    "en": "Micro Flechettes",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "00356685ffb79e4598d8f64c15cd4a9b",
+  "zh": "“武装核心” 电磁手炮",
+  "en": "ArmsKore Coil Gun",
+  "dwarf": "gunner",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "8c5d24bd68d5f14a89a6b87a857ccd9b",
+    "zh": "原子重组",
+    "en": "Re-atomizer",
+    "kind": "clean"
+   },
+   {
+    "id": "26841eb5823a284b81bf7da3792708d7",
+    "zh": "超磁线圈",
+    "en": "Ultra-magnetic Coils",
+    "kind": "clean"
+   },
+   {
+    "id": "f82f326576e8a74899753cb6316b7c20",
+    "zh": "返补模块",
+    "en": "Backfeeding Module",
+    "kind": "balanced"
+   },
+   {
+    "id": "56471f219be014448dfe5f087cabd447",
+    "zh": "鼹鼠",
+    "en": "The Mole",
+    "kind": "balanced"
+   },
+   {
+    "id": "150e6ff53a8ad3478d90928744b3c5eb",
+    "zh": "花式射击",
+    "en": "Trick Shot",
+    "kind": "balanced"
+   },
+   {
+    "id": "fcfc88ff336a3343adbb361f34037af2",
+    "zh": "延后击穿",
+    "en": "Delayed Discharge",
+    "kind": "unstable"
+   },
+   {
+    "id": "80dea90ad5f3174695138ff47a32a96a",
+    "zh": "地狱烈焰",
+    "en": "Hellfire",
+    "kind": "unstable"
+   },
+   {
+    "id": "a6751da1b87c134ebc5710c7431c1453",
+    "zh": "三重连射",
+    "en": "Triple-Tech Chambers",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "1af31165bcb11c48a5a3d1a6ba5a3540",
+  "zh": "深核 GK2 突击步枪",
+  "en": "DeepCore GK2",
+  "dwarf": "scout",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "af945b93a7b9d64ca6dd00683627bc80",
+    "zh": "压缩弹药",
+    "en": "Compact Ammo",
+    "kind": "clean"
+   },
+   {
+    "id": "f6e2e547f2eb674dbda591f47de6d017",
+    "zh": "气压重导",
+    "en": "Gas Rerouting",
+    "kind": "clean"
+   },
+   {
+    "id": "4cdf41f3a0f8e4499d1bac6168347799",
+    "zh": "自制火药",
+    "en": "Homebrew Powder",
+    "kind": "clean"
+   },
+   {
+    "id": "7306221f1264b04b8c025db4de9d1667",
+    "zh": "仁慈超度",
+    "en": "Bullets of Mercy",
+    "kind": "balanced"
+   },
+   {
+    "id": "34b2eb764839c94cb7f96b5567317255",
+    "zh": "点射扳机",
+    "en": "Burst Fire",
+    "kind": "balanced"
+   },
+   {
+    "id": "c3060324ce482c4ab6dc44ed498cba39",
+    "zh": "超频撞针",
+    "en": "Overclocked Firing Mechanism",
+    "kind": "balanced"
+   },
+   {
+    "id": "11f123e174103140957957506bd576d7",
+    "zh": "智能稳定",
+    "en": "AI Stability Engine",
+    "kind": "unstable"
+   },
+   {
+    "id": "ff94b9e7834d774292daccca3ea023b9",
+    "zh": "电击装填",
+    "en": "Electrifying Reload",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "79e91bf15ac1694ba7987c696959c0d1",
+  "zh": "M1000 经典型步枪",
+  "en": "M1000 Classic",
+  "dwarf": "scout",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "8a0122e44e42104baaad6b4534a9de8f",
+    "zh": "专注悬停",
+    "en": "Hoverclock",
+    "kind": "clean"
+   },
+   {
+    "id": "d006e3eee0540242a2b0bca8abcdb387",
+    "zh": "精简弹夹",
+    "en": "Minimal Clips",
+    "kind": "clean"
+   },
+   {
+    "id": "d1544b3528938a48964e8d9a6309d1da",
+    "zh": "主动稳定",
+    "en": "Active Stability System",
+    "kind": "balanced"
+   },
+   {
+    "id": "2a12358f750b704996c37d467ecf1d36",
+    "zh": "腰射潮人",
+    "en": "Hipster",
+    "kind": "balanced"
+   },
+   {
+    "id": "aac9b6e4458458478e50db87324097eb",
+    "zh": "电击瞄准",
+    "en": "Electrocuting Focus Shots",
+    "kind": "unstable"
+   },
+   {
+    "id": "4d2acafc30ffb542a645c75948efe75f",
+    "zh": "死亡标记",
+    "en": "Marked For Death",
+    "kind": "unstable"
+   },
+   {
+    "id": "1073ceebecbc014e8370e259040eb71c",
+    "zh": "过冷枪膛",
+    "en": "Supercooling Chamber",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "3df53ab5b7f66048b686f785f634e5a4",
+  "zh": "DRAK-25 电浆卡宾枪",
+  "en": "DRAK-25 Plasma Carbine",
+  "dwarf": "scout",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "d831b000f2a2c84c8749a5b182348574",
+    "zh": "暴力散热",
+    "en": "Aggressive Venting",
+    "kind": "clean"
+   },
+   {
+    "id": "00ea09da14da7646982dd5a1b2467a08",
+    "zh": "液冷散热",
+    "en": "Thermal Liquid Coolant",
+    "kind": "clean"
+   },
+   {
+    "id": "943da878eba6f1428b1866736ee08395",
+    "zh": "恒温电导",
+    "en": "Conductive Thermals",
+    "kind": "balanced"
+   },
+   {
+    "id": "1bd74059739e094bbe0a3b79f2e94b46",
+    "zh": "弹跳电浆",
+    "en": "Impact Deflection",
+    "kind": "balanced"
+   },
+   {
+    "id": "5abf1c487bf3bd4bafdaf2a4428720ec",
+    "zh": "模块重调",
+    "en": "Rewiring Mod",
+    "kind": "balanced"
+   },
+   {
+    "id": "9225769777355041bdeb70cacd946a27",
+    "zh": "爆能电浆",
+    "en": "Overtuned Particle Accelerator",
+    "kind": "unstable"
+   },
+   {
+    "id": "532714b803867c4f8aa6ea78fa4eaaea",
+    "zh": "护盾协能",
+    "en": "Shield Battery Booster",
+    "kind": "unstable"
+   },
+   {
+    "id": "bffe0c3436ac584d890b6efe9124aaf1",
+    "zh": "废热回导",
+    "en": "Thermal Exhaust Feedback",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "895756cb9017b0419d74c47ac45a16a5",
+  "zh": "应急霰弹枪",
+  "en": "Jury-rigged Boomstick",
+  "dwarf": "scout",
+  "starter": true,
+  "overclocks": [
+   {
+    "id": "fa40ee4a1f8cb04fbfaf916469e4b167",
+    "zh": "压缩弹壳",
+    "en": "Compact Shells",
+    "kind": "clean"
+   },
+   {
+    "id": "e6daf7d6065004439ef966d6fdbd69a6",
+    "zh": "特殊火药",
+    "en": "Special Powder",
+    "kind": "clean"
+   },
+   {
+    "id": "3f68cb7c2fab2843b1446d133bd92c1d",
+    "zh": "填充弹壳",
+    "en": "Stuffed Shells",
+    "kind": "clean"
+   },
+   {
+    "id": "ef0cac2aef57bd41a72155b4da395d47",
+    "zh": "异形弹壳",
+    "en": "Shaped Shells",
+    "kind": "balanced"
+   },
+   {
+    "id": "5f090bb3efc96f4297f1bfc3f152c663",
+    "zh": "双管齐下",
+    "en": "Double Barrel",
+    "kind": "unstable"
+   },
+   {
+    "id": "0b1a2ec60168c54e9e47ca764c3b70bd",
+    "zh": "超大弹壳",
+    "en": "Jumbo Shells",
+    "kind": "unstable"
+   },
+   {
+    "id": "b83f4c260797554ab8dafead6e9e155e",
+    "zh": "广域电留",
+    "en": "Shell Shocker",
+    "kind": "unstable"
+   },
+   {
+    "id": "c955e2022fd9804d8a31a99c8e17892d",
+    "zh": "冲击增幅",
+    "en": "Shockwave Amplifier",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "9736ee110d4c8749a224af6f2dba0160",
+  "zh": "朱可夫 NUK17 双持冲锋枪",
+  "en": "Zhukov NUK17",
+  "dwarf": "scout",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "98a0452b235402459cff5cc3b34ccc69",
+    "zh": "精简弹匣",
+    "en": "Minimal Magazines",
+    "kind": "clean"
+   },
+   {
+    "id": "3e740440fd5f4b44ac1275cad4bae1e0",
+    "zh": "狂躁双枪",
+    "en": "Berzerkovs",
+    "kind": "balanced"
+   },
+   {
+    "id": "24a286c31f45ea469a20102af4d741d3",
+    "zh": "定制弹壳",
+    "en": "Custom Casings",
+    "kind": "balanced"
+   },
+   {
+    "id": "1ee001392b4ce74297929aea2c888ca5",
+    "zh": "机动战术",
+    "en": "Tactical Mobility",
+    "kind": "balanced"
+   },
+   {
+    "id": "43cd8d27eaeaaa4a8e6dc43e0438a10c",
+    "zh": "冰冻陷阱",
+    "en": "Cryo Minelets",
+    "kind": "unstable"
+   },
+   {
+    "id": "faf35071ba63b2429855fbc8a09bffd0",
+    "zh": "内置起爆",
+    "en": "Embedded Detonators",
+    "kind": "unstable"
+   },
+   {
+    "id": "828b2bbc50ec424385efd00ea6854597",
+    "zh": "热气回收",
+    "en": "Gas Recycling",
+    "kind": "unstable"
+   },
+   {
+    "id": "fbe7ba5becf26d40b904733c44dae364",
+    "zh": "扩膛改装",
+    "en": "High Caliber Rounds",
+    "kind": "unstable"
+   }
+  ]
+ },
+ {
+  "id": "0598b596016e324886832d1a6d62f981",
+  "zh": "尼桑卡 X-80 “闪电鲨” 战术弩",
+  "en": "Nishanka Boltshark X-80",
+  "dwarf": "scout",
+  "starter": false,
+  "overclocks": [
+   {
+    "id": "1cfa57fa35d0db49a9aaf87caa011ef4",
+    "zh": "速射模式",
+    "en": "Quick Fire",
+    "kind": "clean"
+   },
+   {
+    "id": "6c464531820ea849bb3c80c0f190a74f",
+    "zh": "行家里手",
+    "en": "The Specialist",
+    "kind": "clean"
+   },
+   {
+    "id": "75cfd0a90f31c94a9d6a8d02147de1fc",
+    "zh": "冰冻弩箭",
+    "en": "Cryo Bolt",
+    "kind": "balanced"
+   },
+   {
+    "id": "ddca81e29c6be8488c2df4f0b0c72a72",
+    "zh": "火焰弩箭",
+    "en": "Fire Bolt",
+    "kind": "balanced"
+   },
+   {
+    "id": "aecb0f241dfa194ab04bbb86563fa840",
+    "zh": "乘胜锥击",
+    "en": "Bodkin Points",
+    "kind": "unstable"
+   },
+   {
+    "id": "233080b327832848aab1d1ef8acc1099",
+    "zh": "速取箭袋",
+    "en": "Quickdraw Quiver",
+    "kind": "unstable"
+   },
+   {
+    "id": "62fe96de32a5454eb0f1952bd68dbaf4",
+    "zh": "一箭三连",
+    "en": "Trifork Volley",
+    "kind": "unstable"
+   }
+  ]
+ }
+]
