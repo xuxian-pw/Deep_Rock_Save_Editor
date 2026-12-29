@@ -528,15 +528,7 @@ impl App {
             (_, Some(Ok(text))) => ("完成", Color32::LIGHT_GREEN, text.clone()),
             _ => match pending {
                 Some(text) => ("还没写入", Color32::LIGHT_YELLOW, text),
-                None => {
-                    if self.page == Page::Edit {
-                        let hint = "打开武器的开关，或改空白核心的数量，再写入存档。";
-                        ui.with_layout(Layout::left_to_right(Align::Center), |ui| {
-                            ui.colored_label(DIM, hint);
-                        });
-                    }
-                    return;
-                }
+                None => return,
             },
         };
         ui.with_layout(Layout::left_to_right(Align::Center), |ui| {
@@ -875,6 +867,23 @@ mod tests {
             .click();
         ui.run_steps(3);
         assert!(ui.state().unlock.contains(&w.id));
+    }
+
+    #[test]
+    fn typing_cores_then_writing_without_enter() {
+        // 超过上限的数字会按上限写入。
+        for (typed, written) in [("20", 20), ("5000", MAX_CORES)] {
+            let env = Env::new();
+            let mut ui = env.open(|| false);
+            ui.get_by_role_and_label(egui::accesskit::Role::SpinButton, "空白核心")
+                .click();
+            ui.run_steps(3);
+            ui.event(egui::Event::Text(typed.into()));
+            ui.run_steps(3);
+            click(&mut ui, "全部解锁");
+            click(&mut ui, "写入存档");
+            assert_eq!(summary(&env.save()), (0, written), "输入 {typed}");
+        }
     }
 
     #[test]
