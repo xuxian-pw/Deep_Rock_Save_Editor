@@ -26,6 +26,7 @@ cargo test
 cargo build --release    # target/release/drg-save-editor.exe
 ```
 
+- 发布时在构建命令后加上 `--config "target.'cfg(windows)'.rustflags=['--remap-path-prefix=<用户目录>\.cargo=cargo']"`，否则 exe 里会带有本机用户名。
 - 用真实存档测试（只读）：设置环境变量 `DRG_TEST_SAVES=<存档目录>` 再运行 `cargo test`。
 - `--save <文件>`、`--backups <目录>`：打开指定的存档和备份目录，适合拿副本测试。
 - `--test-unowned`：允许解锁没拥有的武器。大批量添加还没在游戏里测过，所以平时不能打开这些武器的开关。
